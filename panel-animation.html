@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:transparent}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes flow{0%{stroke-dashoffset:60}100%{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.3}50%{opacity:.9}}
+@keyframes hit{0%,100%{fill:#211F54;fill-opacity:.08}50%{fill:#FFE85B;fill-opacity:.25}}
+.r{animation:pulse 2s ease-in-out infinite}
+.r:nth-child(2){animation-delay:.25s}.r:nth-child(3){animation-delay:.5s}
+.r:nth-child(4){animation-delay:.75s}.r:nth-child(5){animation-delay:1s}
+.r:nth-child(6){animation-delay:1.25s}.r:nth-child(7){animation-delay:1.5s}
+.r:nth-child(8){animation-delay:1.75s}
+.sc{animation:glow 2s ease-in-out infinite}
+.f1{stroke-dasharray:12 8;animation:flow 1.2s linear infinite}
+.f2{stroke-dasharray:12 8;animation:flow 1.2s linear infinite .4s}
+.f3{stroke-dasharray:12 8;animation:flow 1.4s linear infinite .8s}
+.p{animation:hit 2s ease-in-out infinite}
+.p:nth-child(2){animation-delay:.3s}.p:nth-child(3){animation-delay:.6s}
+</style>
+</head>
+<body>
+<svg width="100%" viewBox="0 0 680 260" xmlns="http://www.w3.org/2000/svg">
+<rect width="680" height="260" fill="#211F54" rx="12" opacity=".04"/>
+<rect width="680" height="260" fill="none" stroke="#211F54" stroke-width="0.5" rx="12" opacity=".15"/>
+<g transform="translate(90,120)">
+  <line class="r" x1="0" y1="-44" x2="0" y2="-30" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="31" y1="-31" x2="21" y2="-21" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="44" y1="0" x2="30" y2="0" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="31" y1="31" x2="21" y2="21" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="0" y1="44" x2="0" y2="30" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="-31" y1="31" x2="-21" y2="21" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="-44" y1="0" x2="-30" y2="0" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="r" x1="-31" y1="-31" x2="-21" y2="-21" stroke="#FFE85B" stroke-width="2.5" stroke-linecap="round"/>
+  <circle class="sc" cx="0" cy="0" r="24" fill="#FFE85B" stroke="#FF7C2A" stroke-width="1.5" opacity=".9"/>
+  <circle cx="0" cy="0" r="16" fill="#FF7C2A" opacity=".9"/>
+</g>
+<text font-family="Inter,sans-serif" font-size="11" fill="#636669" font-weight="500" x="90" y="175" text-anchor="middle">Sun</text>
+<path class="f1" d="M148 116 L228 116" fill="none" stroke="#FFE85B" stroke-width="2" stroke-linecap="round"/>
+<path class="f2" d="M148 120 L228 120" fill="none" stroke="#FF7C2A" stroke-width="1.5" stroke-linecap="round"/>
+<path class="f3" d="M148 124 L228 124" fill="none" stroke="#FFE85B" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(240,75)">
+  <rect x="0" y="0" width="130" height="90" rx="4" fill="#211F54" fill-opacity=".06" stroke="#211F54" stroke-width="1" stroke-opacity=".3"/>
+  <line x1="0" y1="30" x2="130" y2="30" stroke="#211F54" stroke-width=".5" opacity=".2"/>
+  <line x1="0" y1="60" x2="130" y2="60" stroke="#211F54" stroke-width=".5" opacity=".2"/>
+  <line x1="43" y1="0" x2="43" y2="90" stroke="#211F54" stroke-width=".5" opacity=".2"/>
+  <line x1="87" y1="0" x2="87" y2="90" stroke="#211F54" stroke-width=".5" opacity=".2"/>
+  <rect class="p" x="3" y="3" width="37" height="24" rx="2"/>
+  <rect class="p" x="47" y="3" width="37" height="24" rx="2"/>
+  <rect class="p" x="91" y="3" width="37" height="24" rx="2"/>
+  <rect class="p" x="3" y="33" width="37" height="24" rx="2"/>
+  <rect class="p" x="47" y="33" width="37" height="24" rx="2"/>
+  <rect class="p" x="91" y="33" width="37" height="24" rx="2"/>
+  <rect class="p" x="3" y="63" width="37" height="24" rx="2"/>
+  <rect class="p" x="47" y="63" width="37" height="24" rx="2"/>
+  <rect class="p" x="91" y="63" width="37" height="24" rx="2"/>
+  <rect x="0" y="0" width="130" height="90" rx="4" fill="none" stroke="#0FEAC0" stroke-width="1.5" stroke-opacity=".6"/>
+</g>
+<text font-family="Inter,sans-serif" font-size="11" fill="#636669" font-weight="500" x="305" y="185" text-anchor="middle">Solar panels</text>
+<text font-family="Inter,sans-serif" font-size="10" fill="#888" x="305" y="198" text-anchor="middle">DC electricity generated</text>
+<path class="f1" d="M372 120 L448 120" fill="none" stroke="#0FEAC0" stroke-width="2.5" stroke-linecap="round"/>
+<path class="f2" d="M372 116 L448 116" fill="none" stroke="#3487EC" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="440,113 452,120 440,127" fill="#0FEAC0" opacity=".8"/>
+<g transform="translate(452,88)">
+  <rect x="0" y="0" width="80" height="64" rx="6" fill="#211F54" fill-opacity=".06" stroke="#3487EC" stroke-width="1.5" stroke-opacity=".7"/>
+  <line x1="12" y1="16" x2="68" y2="16" stroke="#3487EC" stroke-width="1" opacity=".4"/>
+  <line x1="12" y1="32" x2="68" y2="32" stroke="#3487EC" stroke-width="1" opacity=".4"/>
+  <line x1="12" y1="48" x2="68" y2="48" stroke="#3487EC" stroke-width="1" opacity=".4"/>
+  <rect x="8" y="8" width="20" height="48" rx="2" fill="#3487EC" fill-opacity=".15" stroke="#3487EC" stroke-width=".5"/>
+  <path d="M36 20 L52 32 L36 44" fill="none" stroke="#0FEAC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40" cy="32" r="3" fill="#0FEAC0" opacity=".9"/>
+</g>
+<text font-family="Inter,sans-serif" font-size="11" fill="#636669" font-weight="500" x="492" y="175" text-anchor="middle">Inverter</text>
+<text font-family="Inter,sans-serif" font-size="10" fill="#888" x="492" y="188" text-anchor="middle">DC → AC conversion</text>
+</svg>
+</body>
+</html>
